@@ -17,5 +17,8 @@
 # 2.3 function clustering
  ![](https://github.com/G-Division-2021-22/G1-Repository/blob/main/FUNCTION%20%20TREE.png)
 
+# 2.3 CONCEPT GENERTION 
+## DESIGN CONCEPT ,1
+
 
 
