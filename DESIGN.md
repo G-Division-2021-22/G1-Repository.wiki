@@ -10,4 +10,12 @@
 |5.|IT'S A DC MOTOR MACHINE ITS REQURIED CHARING ,WHEN THE CHARGE IS FULL IT'S SHOULD SHOWS GREEN LIGHT .WHEN CHARGE IS LOW IT'S  SHOULD SHOWS RED LIGHT | 
 
 # 2.2 FUNCTION TREE
-|https://github.com/G-Division-2021-22/G1-Repository/blob/main/FUNCTION%20%20TREE.png|
+
+![](https://github.com/G-Division-2021-22/G1-Repository/blob/main/FUNCTION%20%20TREE.png)
+
+
+# 2.3 function clustering
+ ![](https://github.com/G-Division-2021-22/G1-Repository/blob/main/FUNCTION%20%20TREE.png)
+
+
+
