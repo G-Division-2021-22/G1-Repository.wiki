@@ -32,6 +32,17 @@
 ![](https://github.com/G-Division-2021-22/G1-Repository/blob/main/PROJECTN%204%20.jpeg)
 
 # 2.5 ESTABLISHING MEANS-MORPHOLOGICAL CHART
+![](https://github.com/G-Division-2021-22/G1-Repository/blob/main/MORPH.jpeg)
 
+# 2.6 PUGH CHART 
 
+|DESIGN OBJECTIVES|WEIGHATAGE|PRASHANT|AKSHATA|APPANNA|BHIMASHI|DARSHAN|
+|-----------------|----------|--------|-------|-------|--------|-------|
+|ASTHETICS|5|+|+|+|+|+|
+|COST|7|+-|+-|+-|+|+|
+|SAFETY|8|+|+|+|+|+|
+|MAINTANCE|5|+-|+-|+-|+-|+|
+|SEMIAUTOMATIC|8|+|+|+|+|+|
+|SORTING CUBES|7|-|-|--|+|-+|
+|TOTAL|40|28|30|28|33|35|
 
