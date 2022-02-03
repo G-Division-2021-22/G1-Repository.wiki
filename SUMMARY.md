@@ -39,3 +39,14 @@ control it. All factor of measurement of design must be accurate. As conclusion,
 Was  designed and fabricated using low cost material and user friendly interface. This machine can potentially
 some to assist the workers/labours to load from heavy weight by using loading and unload 
 
+# TEAM MEMBERS 
+
+|SI.NO|NAMES|ADDRESS|HOBBIES|AMBITION|PHOTOS|
+|-----|-----|-------|-------|--------|------|
+|1.|PRASHANT|RAMADURG|BIKE RIDING,TRACKING,MUSIC|CONTRACTOR|![](https://github.com/GROUP-01/activity1/blob/main/5.jpeg)
+|2.|DARSHAN|GOKAK|TRAVELING,READING,MUSIC,HIKING|MECHNICAL ENGINEER|![](https://github.com/GROUP-01/activity1/blob/main/4.jpeg)
+|3.|AKSHATA|BIJAPUR|COOKING,DANCE,SINGING,PAINTING|CHEMICAL ENGINEEER|![](https://github.com/GROUP-01/activity1/blob/main/3.jpeg)
+|4.|APPANNA|BAGALKOT|MOVIES,READING,PLAYING|CIVIL ENGINEER|![](https://github.com/GROUP-01/activity1/blob/main/2.jpeg)
+|5.|BHIMSHANKAR|HARUGERI|DANCING,FOOTBALL,BODYBUILDING,LISTENING SONGS|IAS OFFICER|![](https://github.com/GROUP-01/activity1/blob/main/parshya.jpeg)
+
+
