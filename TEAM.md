@@ -1,6 +1,6 @@
 # INTRODUCING G-1 MEMBERS
 
-|SI.NO|NAMES|ADDRESS|HOBBIES|BRANCH|ROLL NO|PHOTOS|
+|SI.NO|NAMES|ADDRESS|HOBBIES|ROLL NO|BRANCH|PHOTOS|
 |-----|-----|-------|-------|------|-------|------|
 |1.|PRASHANT|RAMADURG|BIKE RIDING,TRACKING,MUSIC|G-41|CIVIL|![](https://github.com/GROUP-01/activity1/blob/main/5.jpeg)
 |2.|DARSHAN|GOKAK|TRAVELLING,READING,MUSIC,HIKING|G-44|MECHANICAL|![](https://github.com/GROUP-01/activity1/blob/main/4.jpeg)
