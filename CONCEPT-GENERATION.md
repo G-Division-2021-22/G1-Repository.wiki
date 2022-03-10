@@ -1,3 +1,13 @@
+![https://github.com/G-Division-2021-22/G1-Repository/blob/main/2db9c785-940b-4d30-b310-e27012fe80e3.jpg?raw=true](https://github.com/G-Division-2021-22/G1-Repository/blob/main/2db9c785-940b-4d30-b310-e27012fe80e3.jpg?raw=true)
+
+
+
+
+
+
+
+
+
 # PUGH CHART
 
 |OBJECTIVES|WEIGHTAGE|AKSHATA|APPANNA|BHIMSHI|DARSHAN|PRASHANT|
