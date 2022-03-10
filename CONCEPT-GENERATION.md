@@ -21,17 +21,27 @@
 # Finalized Concept Design 
 ![https://github.com/G-Division-2021-22/G1-Repository/raw/main/2db9c785-940b-4d30-b310-e27012fe80e3.jpg?raw=true](https://github.com/G-Division-2021-22/G1-Repository/raw/main/2db9c785-940b-4d30-b310-e27012fe80e3.jpg?raw=true)
 
+# WEIGHTAGE FOR THE STATED OBJECTIVES
+
+|OBJECTIVES|WEIGHTAGE|
+|----------|---------|
+|Aesthetics|06|
+|Semiautomatic|08|
+|Portable|05|
+|Cost|08|
+|Maintenance|06|
+|Safety|07|
 
 # **PUGH CHART**
 
 |OBJECTIVES|WEIGHTAGE|AKSHATA|APPANNA|BHIMSHI|DARSHAN|PRASHANT|
 |----------|---------|-------|-------|-------|-------|--------|
-|Asthetics|6|++| +- | ++ | ++| ++|
-|Semiautomatic|8|+-|++|++|++|+-|
-|Portable|5|+-|+-|++|++|+-|
-|Cost|8|++|++|+-|++|+-|
-|Maintanance|6|+-|+-|++|+-|+-|
-|Safety|7|++|+-|+-|++|+-|
+|Aesthetics|06|++| +- | ++ | ++| ++|
+|Semiautomatic|08|+-|++|++|++|+-|
+|Portable|05|+-|+-|++|++|+-|
+|Cost|08|++|++|+-|++|+-|
+|Maintenance|06|+-|+-|++|+-|+-|
+|Safety|07|++|+-|+-|++|+-|
 |+ Score| |35|25|32|37|28|
-|- Score| |5|15|8|3|12|
+|- Score| |05|15|08|03|12|
 |Total|40|35|25|32|37|28|
