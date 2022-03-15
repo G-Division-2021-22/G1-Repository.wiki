@@ -1,0 +1,1 @@
+[https://github.com/G-Division-2021-22/G1-Repository/wiki/1.-INTRODUCING-GROUP](https://github.com/G-Division-2021-22/G1-Repository/wiki/1.-INTRODUCING-GROUP)
